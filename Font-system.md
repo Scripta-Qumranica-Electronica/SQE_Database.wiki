@@ -1,2 +1,0 @@
-SQE uses user-made "fonts" for displaying reconstructed letters or those signs whose ROIs ar not yet set or only given as bounding box on the scroll canvas.
-Two facilitate integration of these fonts into the SVG-based frontend and given the fact that they are not used for normal writing but for displaying signs from a manuscript, they are not given in a common font format (like ttf, otf or even svg), but as predefined SVG-pathes.
